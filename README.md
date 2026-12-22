@@ -6,6 +6,12 @@
 
 One line: the dating profile a fridge would write about its owner, going by what is inside it.
 
+> Independent man, 38, and every Tupperware in me says 'Stir halfway, sweetie. Love, Mom.'
+
+The first half is what he would put on his profile. The second half is what the fridge has been holding.
+
+![The line on a profile card](screenshots/entry.png)
+
 ## Run it
 
 ```sh

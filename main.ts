@@ -4,10 +4,12 @@ import { join } from "node:path";
 
 const OUTPUT_DIR = process.env.OUTPUT_DIR ?? "/output";
 
-// Draft 2: the owner's sourdough starter is treated as a child, and the fridge argues
-// that the child needs a second parent, which is the reason to date this person.
-const PROFILE_LINE =
-  "He feeds the sourdough starter in me twice a day and calls it 'my boy,' and frankly, the boy needs a mother.";
+// The line is built in two halves: the profile claims independence, then the
+// labels on the food say who is still cooking for him. The note goes last so the
+// turn arrives on the final words.
+const CLAIM = "Independent man, 38,";
+const EVIDENCE = "and every Tupperware in me says 'Stir halfway, sweetie. Love, Mom.'";
+const PROFILE_LINE = `${CLAIM} ${EVIDENCE}`;
 
 // The gate takes 1 to 200 characters that are not only white space.
 function assertGate(line: string): void {

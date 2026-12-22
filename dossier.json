@@ -1,0 +1,12 @@
+{
+  "entrypoint": "main.ts",
+  "entry_txt": "Independent man, 38, and every Tupperware in me says 'Stir halfway, sweetie. Love, Mom.'",
+  "chars": 88,
+  "bytes": 88,
+  "parts": {
+    "CLAIM": "the dating-profile opening that claims independence",
+    "EVIDENCE": "the fridge's observation of the reheating notes, which undoes the claim",
+    "assertGate": "refuses to write a line that is empty, multi-line or over 200 characters"
+  },
+  "output": "/output/entry.txt, the same bytes on every run"
+}
