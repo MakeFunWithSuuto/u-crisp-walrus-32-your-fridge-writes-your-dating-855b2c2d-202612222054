@@ -1,11 +1,11 @@
 {
   "entrypoint": "main.ts",
-  "entry_txt": "Independent man, 38, and every Tupperware in me says 'Stir halfway, sweetie. Love, Mom.'",
-  "chars": 88,
-  "bytes": 88,
+  "entry_txt": "Widowed in May, Alan has 14 casseroles in me, and the one from Debbie is dated April.",
+  "chars": 85,
+  "bytes": 85,
   "parts": {
-    "CLAIM": "the dating-profile opening that claims independence",
-    "EVIDENCE": "the fridge's observation of the reheating notes, which undoes the claim",
+    "CLAIM": "the widower's dating-profile opening, with the casseroles the fridge is holding",
+    "EVIDENCE": "the date on Debbie's casserole, a month before he was widowed",
     "assertGate": "refuses to write a line that is empty, multi-line or over 200 characters"
   },
   "output": "/output/entry.txt, the same bytes on every run"

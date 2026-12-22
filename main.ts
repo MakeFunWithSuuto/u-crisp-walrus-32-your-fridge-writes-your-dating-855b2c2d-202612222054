@@ -4,11 +4,11 @@ import { join } from "node:path";
 
 const OUTPUT_DIR = process.env.OUTPUT_DIR ?? "/output";
 
-// The line is built in two halves: the profile claims independence, then the
-// labels on the food say who is still cooking for him. The note goes last so the
-// turn arrives on the final words.
-const CLAIM = "Independent man, 38,";
-const EVIDENCE = "and every Tupperware in me says 'Stir halfway, sweetie. Love, Mom.'";
+// The line is built in two halves: a widower's profile with a fridge full of
+// sympathy casseroles, then the date on one lid, which is a month before he was
+// widowed. The date goes last so the turn arrives on the final word.
+const CLAIM = "Widowed in May, Alan has 14 casseroles in me,";
+const EVIDENCE = "and the one from Debbie is dated April.";
 const PROFILE_LINE = `${CLAIM} ${EVIDENCE}`;
 
 // The gate takes 1 to 200 characters that are not only white space.

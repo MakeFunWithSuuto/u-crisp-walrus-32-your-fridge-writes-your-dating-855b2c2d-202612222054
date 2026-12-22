@@ -6,9 +6,9 @@
 
 One line: the dating profile a fridge would write about its owner, going by what is inside it.
 
-> Independent man, 38, and every Tupperware in me says 'Stir halfway, sweetie. Love, Mom.'
+> Widowed in May, Alan has 14 casseroles in me, and the one from Debbie is dated April.
 
-The first half is what he would put on his profile. The second half is what the fridge has been holding.
+The first half is the eligible widower. The second half is what the fridge noticed on the lid.
 
 ![The line on a profile card](screenshots/entry.png)
 
